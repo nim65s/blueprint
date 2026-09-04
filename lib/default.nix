@@ -294,7 +294,7 @@ in rec {
             in
             lib.filterAttrs (_name: value: value != null) users;
         in
-        importDir (src + "/users") mkUsers;
+        importDir (src + "/homes") mkUsers;
 
       # Attribute set mapping hostname (defined in hosts/) to a set of home
       # configurations (modules) for that host. If a host has no home
